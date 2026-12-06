@@ -20,6 +20,8 @@ The guidance applies to static and interactive visualisations, dashboards, wayfi
 
 The primary source is [Inclusive Design of Charts, Graphs, Maps and Dynamic Complex Graphics](Inclusive_Design_Charts_Maps_and_Complex_Graphics.md). It contains practical design and implementation guidance, a test catalogue, worked examples, an evidence-record template and a release checklist. Keep this README and [`AGENTS.md`](AGENTS.md) aligned with that guide.
 
+[Designing agentic experiences for accessible charts, maps and complex graphics](LGIR_S_Agentic_Design_for_Accessible_Graphics.md) is a discussion draft on applying LGIR+S to multimodal exploration, agent interactions and evaluation.
+
 This is a documentation-first repository. Do not assume it has an application, build system or test suite unless one is added and verified. Recommendations, examples and heuristics in the guide are not automatically legal requirements or guarantees of conformance.
 
 ## Principles and approaches
